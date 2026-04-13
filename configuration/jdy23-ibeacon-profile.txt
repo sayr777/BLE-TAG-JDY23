@@ -1,0 +1,18 @@
+AT+VER\r\n
+AT+DEFAULT\r\n
+AT+HOSTEN3\r\n
+AT+NAMETAG-JDY23\r\n
+AT+ADVIN9\r\n
+AT+ALED0\r\n
+AT+IBUUIDFDA50693A4E24FB1AFCFC6EB07647825\r\n
+AT+MAJOR0001\r\n
+AT+MINOR0001\r\n
+AT+ENLOG0\r\n
+AT+RST\r\n
+
+# Notes:
+# - every command must be sent with \r\n
+# - replace NAME / MAJOR / MINOR for each device
+# - ADVIN9 is intended as 1000 ms and must be verified on a real sample
+# - HOSTEN3 = iBeacon mode
+# - keep default TX power unless field tests require a different value
